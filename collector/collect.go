@@ -233,6 +233,10 @@ func Collect(o CollectConfig, dbnames []string) *pgmetrics.Model {
 	// to be added.
 	if !o.UseExtendedQP {
 		connstr += makeKV("default_query_exec_mode", "simple_protocol")
+		// pgx refuses simple-protocol queries when the server reports
+		// standard_conforming_strings=off, and nothing collected here depends
+		// on that setting.
+		connstr += makeKV("standard_conforming_strings", "on")
 	}
 
 	// if "all DBs" was specified, collect the names of databases first
