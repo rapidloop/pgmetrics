@@ -233,6 +233,7 @@ func Collect(o CollectConfig, dbnames []string) *pgmetrics.Model {
 	// to be added.
 	if !o.UseExtendedQP {
 		connstr += makeKV("default_query_exec_mode", "simple_protocol")
+		connstr += makeKV("standard_conforming_strings", "on")
 	}
 
 	// if "all DBs" was specified, collect the names of databases first
