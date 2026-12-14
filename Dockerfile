@@ -1,5 +1,5 @@
-FROM golang:1.27.0
-RUN GO111MODULES=on CGO_ENABLED=0 GOOS=linux go install -v github.com/rapidloop/pgmetrics/cmd/pgmetrics@latest
+FROM golang:1.27.5
+RUN CGO_ENABLED=0 GOOS=linux go install -v github.com/rapidloop/pgmetrics/cmd/pgmetrics@latest
 
 FROM alpine:latest  
 RUN apk --no-cache add ca-certificates
