@@ -5,7 +5,7 @@ require (
 	github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/monitor/armmonitor v0.11.0
 	github.com/aws/aws-sdk-go v1.54.9
 	github.com/dustin/go-humanize v1.1.0
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/pborman/getopt v1.1.0
 	golang.org/x/mod v0.44.0
 	golang.org/x/term v0.49.0
